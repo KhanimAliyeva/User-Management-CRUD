@@ -1,0 +1,18 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:content-box;
+    
+}
+
+body {
+    background: #f5f7fb;
+}
+
+table thead {
+    background: linear-gradient(90deg, #202a44, #1e3a8a);
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
